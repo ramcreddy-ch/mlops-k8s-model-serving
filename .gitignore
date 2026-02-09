@@ -1,0 +1,10 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+
+# IDE
+.idea/
+.vscode/
